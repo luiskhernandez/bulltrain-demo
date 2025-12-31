@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 
 docker stop \
-  untitled_application_dev
+  bullet_train_demo_dev
